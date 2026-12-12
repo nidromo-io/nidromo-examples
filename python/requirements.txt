@@ -1,0 +1,2 @@
+# nidromo-python is not on PyPI yet: the wheel of the GitHub release
+nidromo @ https://github.com/nidromo-io/nidromo-python/releases/download/v0.1.0/nidromo-0.1.0-py3-none-any.whl

@@ -1,0 +1,26 @@
+{
+  "name": "nidromo-example-nextjs",
+  "private": true,
+  "description": "A league table with Next.js (App Router, server component) and the Nidromo client",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "nidromo": "https://github.com/nidromo-io/nidromo-js/releases/download/v0.1.0/nidromo-0.1.0.tgz",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.3"
+  }
+}

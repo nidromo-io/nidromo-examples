@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f5f4ef;
+  color: #0e2b24;
+}
+
+main {
+  max-width: 44rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 0.4rem 0.5rem;
+  text-align: right;
+  border-bottom: 1px solid #d8d6cc;
+}
+
+th.team,
+td.team {
+  text-align: left;
+}
+
+.error {
+  padding: 0.75rem;
+  background: #ffe4da;
+}
+
+.source {
+  font-size: 0.85rem;
+  color: #44605a;
+}

@@ -1,0 +1,15 @@
+{
+  "name": "nidromo-example-node",
+  "private": true,
+  "type": "module",
+  "description": "Prints a league table with the Nidromo client",
+  "scripts": {
+    "start": "node standings.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nidromo": "https://github.com/nidromo-io/nidromo-js/releases/download/v0.1.0/nidromo-0.1.0.tgz"
+  }
+}
